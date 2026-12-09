@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "betterladdersmod",
   "version": "${version}",
-  "name": "Better Ladders (Continued)",
+  "name": "Better Ladders (Revived)",
   "description": "Unofficial Minecraft 26.x continuation of Better Ladders. Place ladders anywhere without requiring supporting blocks.",
   "authors": [
     "meeetj",
@@ -10,7 +10,7 @@
     "Community Continuation Maintainer"
   ],
   "contact": {
-    "homepage": "https://modrinth.com/mod/better-ladders-continued",
+    "homepage": "https://modrinth.com/mod/better-ladders-revived",
     "sources": "https://github.com/MageY-mc/better-ladders-continued",
     "issues": "https://github.com/MageY-mc/better-ladders-continued/issues"
   },

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "betterladdersmod",
+  "version": "${version}",
+  "name": "Better Ladders (Continued)",
+  "description": "Unofficial Minecraft 26.x continuation of Better Ladders. Place ladders anywhere without requiring supporting blocks.",
+  "authors": [
+    "meeetj",
+    "SFort",
+    "Community Continuation Maintainer"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/better-ladders-continued",
+    "sources": "https://github.com/MageY-mc/better-ladders-continued",
+    "issues": "https://github.com/MageY-mc/better-ladders-continued/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/betterladders/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.meee.betterladdersmod.fabric.BetterLaddersFabric"
+    ]
+  },
+  "mixins": [
+    "betterladdersmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": ">=26.3",
+    "java": ">=25"
+  }
+}
